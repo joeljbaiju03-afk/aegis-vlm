@@ -1,0 +1,13 @@
+﻿model:
+  model_id: "Salesforce/blip-vqa-base"
+  device: "cpu"
+  quantization: null
+
+steering:
+  steering_coefficient: 0.15
+  target_layers:
+    - 8
+    - 10
+    - 11
+  activation_dim: 768
+  drift_threshold: 0.25
